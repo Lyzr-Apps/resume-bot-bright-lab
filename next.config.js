@@ -24,6 +24,7 @@ const nextConfig = {
     // Add experimental features here if needed
   },
 
+
   // Configure headers for security and iframe embedding
   async headers() {
     return [

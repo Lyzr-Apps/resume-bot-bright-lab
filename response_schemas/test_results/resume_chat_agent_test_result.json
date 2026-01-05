@@ -1,0 +1,15 @@
+{
+  "agent_name": "Resume Chat Agent",
+  "agent_id": "695b3b95c2dad05ba69ac613",
+  "test_message": "What are the main skills listed in the resume?",
+  "expected_purpose": "Answer questions about professional background, skills, work experience, education, and qualifications from resume",
+  "timestamp": "2026-01-05T04:18:39.708237",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "I apologize, but I cannot provide details about the skills in the resume at this moment. It seems that while I've been instructed to help with resume-related queries, the actual resume document is not currently loaded or accessible in the knowledge base. Without the specific resume content, I cannot accurately list the candidate's skills. If you could provide the resume or upload it to the knowledge base, I would be happy to help you identify the main skills."
+  },
+  "raw_response": "I apologize, but I cannot provide details about the skills in the resume at this moment. It seems that while I've been instructed to help with resume-related queries, the actual resume document is not currently loaded or accessible in the knowledge base. Without the specific resume content, I cannot accurately list the candidate's skills. If you could provide the resume or upload it to the knowledge base, I would be happy to help you identify the main skills."
+}

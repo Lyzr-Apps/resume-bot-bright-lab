@@ -1,0 +1,43 @@
+{
+  "agent_name": "Resume Chat Agent",
+  "agent_id": "695b3b95c2dad05ba69ac613",
+  "agent_purpose": "Answer questions about professional background, skills, work experience, education, and qualifications from resume",
+  "description": "Conversational Q&A agent that searches resume content and provides accurate answers while maintaining context",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Resume Chat Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "raw_text": "I apologize, but I cannot provide details about the skills in the resume at this moment. It seems that while I've been instructed to help with resume-related queries, the actual resume document is not currently loaded or accessible in the knowledge base. Without the specific resume content, I cannot accurately list the candidate's skills. If you could provide the resume or upload it to the knowledge base, I would be happy to help you identify the main skills."
+  },
+  "test_timestamp": "2026-01-05T04:18:39.709000",
+  "test_passed": false
+}
